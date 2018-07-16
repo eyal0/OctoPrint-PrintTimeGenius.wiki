@@ -8,4 +8,9 @@ If you want to use the latest OctoPrint, you can choose that in the settings.
 ### Is it working?
 
 If you see the gold star, it's working:
+
 ![print time with a gold star next to it](https://user-images.githubusercontent.com/109809/42742753-4f351186-88c6-11e8-9174-0d19d652e300.png)
+
+Also, you should check that there are no errors in the log:
+
+![Check the PrintTimeGenius log](https://user-images.githubusercontent.com/109809/42742839-0cce6c9c-88c7-11e8-9afe-4e4ccb7df74d.png)
