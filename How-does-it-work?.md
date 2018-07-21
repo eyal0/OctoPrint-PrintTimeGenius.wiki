@@ -12,7 +12,7 @@ Then, while printing, subtract the print time so far from the estimated total pr
 
 After printing for a while, OctoPrint can make a new estimate based on the printing so far.  OctoPrint will assume that if, for example, 30% of the file has been printed, then the remaining time can be extrapolated from assuming that the print is 30% done.
 
-![remaining print time = print time so far * (1 - \frac{1}{progress})](http://www.sciweavers.org/tex2img.php?eq=remaining%20print%20time%20%3D%20print%20time%20so%20far%2A%20%281%20-%20%5Cfrac%7B1%7D%7Bprogress%7D%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![remaining print time = print time so far * (1 - \frac{1}{progress})](http://www.sciweavers.org/tex2img.php?eq=remaining%20print%20time%20%3D%20print%20time%20so%20far%2A%20%281%20-%20%5Cfrac%7B1%7D%7Bprogress%7D%29&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
 
 ## Why OctoPrint analysis doesn't work well
 
