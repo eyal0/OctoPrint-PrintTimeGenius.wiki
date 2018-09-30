@@ -14,3 +14,9 @@ If you see the gold star, it's working:
 Also, you should check that there are no errors in the log:
 
 ![Check the PrintTimeGenius log](https://user-images.githubusercontent.com/109809/42742839-0cce6c9c-88c7-11e8-9afe-4e4ccb7df74d.png)
+
+### No gold star 🌟
+
+After you upload, the file analysis begins. It is cancelled if printing starts and a log message to that effect is added to the PTG log.
+
+To solve this problem, either wait a little between uploading and printing or enable the option to analyze while printing.
