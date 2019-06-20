@@ -20,3 +20,9 @@ Also, you should check that there are no errors in the log:
 After you upload, the file analysis begins. It is cancelled if printing starts and a log message to that effect is added to the PTG log.
 
 To solve this problem, either wait a little between uploading and printing or enable the option to analyze while printing.
+
+### It isn't working and in the log I see `Total time: inf`
+
+That's because PTG calculated that the total time to print was infinity.  That can happen if you have some bad settings.  For example, maybe your max print speed or max acceleration is set to 0.  To fix this, look at the M200,M201,M203,M204,... lines in PTG's log.  You can look up those M codes on Google or [here](http://marlinfw.org/docs/gcode/M203.html).
+
+Compare those PTG settings with the ones that you get if you command the printer `M503` while it isn't printing.  Sometimes running `M503` once will solve the problem for good.  If you find that PTG and `M503` disagree on settings still, [file an issue](https://github.com/eyal0/OctoPrint-PrintTimeGenius/issues/new) and include the logs and the `M503` output
