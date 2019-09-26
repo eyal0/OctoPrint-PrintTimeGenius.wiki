@@ -46,9 +46,9 @@ PrintTimeGenius divides the printing into 3 sections:
 2. Extruding: From the end of heating until no more filament comes out of the extruder.
 3. Cooling: From the end of extruding until the print is done, including moving the extruder out of the way and moving the platform to cool.
 
-After each successful print, the estimate and actual are recorded.  The last first prints are saved and an average is taken.  PrintTimeGenius uses those to compensate the estimated print time:
+After each successful print, the estimate and actual are recorded.  The most recent five prints are saved.  PrintTimeGenius uses those to compensate the estimated print time like this:
 1. The average heating time replaces the estimated heat-up time.
-2. The extruding time is scaled to compensate for errors.  For example, if extruding estimate is off by 5% on average then take 5% off the estimate.
+2. The extruding time is scaled to compensate for errors.  For example, if actual extruding is slower than estimated by 5% then take 5% off the estimate.
 3. The average cooling time replaces the estimated cooling time.
 
-The compensated values are the ones actually reported.
+The compensated values are the ones actually reported.  They can be viewed as a table in the settings.
