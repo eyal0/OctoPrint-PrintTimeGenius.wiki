@@ -1,3 +1,10 @@
+### Printing time is way off
+
+There could be a few reasons for this.
+
+1. PTG has a compensation factor built-in.  It looks at the most recent 5 prints and tries to find if printing is taking less time than predicted.  If so, it will adjust predictions.  To check, look at the "Compensation values" in the "Advanced" section of the settings.  Also look in the PTG logs for `Average scaling factor`.  It should usually be near 1.0.
+2. PTG needs to know your printer settings in order to make a good estimate.  PTG will notice whenever you run M503 and will store those settings.  Check that the settings in the log match the ones on your printer by typing `M503` in the printer's console and comparing the lines with the ones in the log near where it says `marlin-calc`.  The `M503` output will have many more lines than in the log but the `M200`-`M205` should match, along with `M220`, `M221`, and `M900`.  Also view the file `~/.octoprint/data/PrintTimeGenius/printer_config.yaml`, it should also match `M503` output.
+
 ### Can't install / Command "python setup.py egg_info" failed / ImportError: cannot import name PrintTimeEstimator
 
 Check that you are using a version of OctoPrint on or after 1.3.9rc1.  Check that you are also using the latest version of PrintTimeGenius.
