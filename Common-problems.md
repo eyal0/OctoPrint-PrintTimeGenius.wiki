@@ -1,3 +1,13 @@
+### The progress bar doesn't match the progress reported in my other plugin
+
+OctoPrint by default displays the progress of the print as a percentage of the file because it doesn't have an accurate print time estimation.  So if the printer is halfway through the file, it will display "50%".  But that isn't necessarily the same as the print **time** progress.  You might be 50% of the way through the file but not 50% of the total print time, because some parts of the file take longer to print than others (this is normal).
+
+PrintTimeGenius does have an accurate one so it will helpfully replace the progress bar with one that is based on *time* and not on *bytes*.  But it can only do this for the web interface, not for other plugins.  This will cause you to see slightly different progress bars in some places.  This has no effect on print times.
+
+If you *don't* want PrintTimeGenius to adjust the progress bar, turn off the `Display precise durations instead of fuzzy ones` option in the settings.
+
+If you want other plugins to show the better progress bar, ask the author of that plugin to calculate the time-based progress (time remaining over total print time) and display that instead.  OctoPrint-PrintTimeGenius cannot fix this for you.
+
 ### Printing time is way off
 
 There could be a few reasons for this.
